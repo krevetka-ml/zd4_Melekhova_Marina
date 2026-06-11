@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="zd4_Melekhova_Marina.CurrencyRatesPage"
+             Title="Курсы валют">
+
+    <VerticalStackLayout Padding="20" Spacing="20">
+
+        <!-- Сетка с двумя колонками одинаковой ширины -->
+        <Grid ColumnDefinitions="*,*">
+
+            <!-- Курсы валют -->
+            <VerticalStackLayout Grid.Column="0" Spacing="15">
+                <Label Text="Центробанк РФ:" FontSize="18" FontAttributes="Bold"/>
+                <Label Text="USD" FontSize="16"/>
+                <Label Text="80.000" FontSize="16" TextColor="Green"/>
+                <Label Text="EUR" FontSize="16" Margin="0,10,0,0"/>
+                <Label Text="86.000" FontSize="16" TextColor="Green"/>
+            </VerticalStackLayout>
+
+            <!-- Дата -->
+            <VerticalStackLayout Grid.Column="1" Spacing="15">
+                <Label Text="Текущая дата:" FontSize="18" FontAttributes="Bold"/>
+                <DatePicker x:Name="datePicker" HorizontalOptions="FillAndExpand"/>
+            </VerticalStackLayout>
+
+        </Grid>
+
+    </VerticalStackLayout>
+</ContentPage>
