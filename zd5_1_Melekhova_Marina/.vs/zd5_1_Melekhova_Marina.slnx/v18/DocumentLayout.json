@@ -1,0 +1,174 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Users\\\u041C\u0430\u0440\u0438\u043D\u0430\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\2 \u043A\u0443\u0440\u0441\\\u0423\u041F_\u041C\u0438\u0440\u043E\u0448\u043D\u0438\u0447\u0435\u043D\u043A\u043E\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 5\\zd5_1_Melekhova_Marina\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{069E6A14-3AD0-318B-37A4-8294D99972E5}|zd5_1_Melekhova_Marina.csproj|d:\\users\\\u043C\u0430\u0440\u0438\u043D\u0430\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\2 \u043A\u0443\u0440\u0441\\\u0443\u043F_\u043C\u0438\u0440\u043E\u0448\u043D\u0438\u0447\u0435\u043D\u043A\u043E\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 5\\zd5_1_melekhova_marina\\currencyratespage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{069E6A14-3AD0-318B-37A4-8294D99972E5}|zd5_1_Melekhova_Marina.csproj|solutionrelative:currencyratespage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{069E6A14-3AD0-318B-37A4-8294D99972E5}|zd5_1_Melekhova_Marina.csproj|d:\\users\\\u043C\u0430\u0440\u0438\u043D\u0430\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\2 \u043A\u0443\u0440\u0441\\\u0443\u043F_\u043C\u0438\u0440\u043E\u0448\u043D\u0438\u0447\u0435\u043D\u043A\u043E\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 5\\zd5_1_melekhova_marina\\currencyratespage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{069E6A14-3AD0-318B-37A4-8294D99972E5}|zd5_1_Melekhova_Marina.csproj|solutionrelative:currencyratespage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{069E6A14-3AD0-318B-37A4-8294D99972E5}|zd5_1_Melekhova_Marina.csproj|d:\\users\\\u043C\u0430\u0440\u0438\u043D\u0430\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\2 \u043A\u0443\u0440\u0441\\\u0443\u043F_\u043C\u0438\u0440\u043E\u0448\u043D\u0438\u0447\u0435\u043D\u043A\u043E\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 5\\zd5_1_melekhova_marina\\creditcalculatorpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{069E6A14-3AD0-318B-37A4-8294D99972E5}|zd5_1_Melekhova_Marina.csproj|solutionrelative:creditcalculatorpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{069E6A14-3AD0-318B-37A4-8294D99972E5}|zd5_1_Melekhova_Marina.csproj|d:\\users\\\u043C\u0430\u0440\u0438\u043D\u0430\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\2 \u043A\u0443\u0440\u0441\\\u0443\u043F_\u043C\u0438\u0440\u043E\u0448\u043D\u0438\u0447\u0435\u043D\u043A\u043E\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 5\\zd5_1_melekhova_marina\\welcomepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{069E6A14-3AD0-318B-37A4-8294D99972E5}|zd5_1_Melekhova_Marina.csproj|solutionrelative:welcomepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{069E6A14-3AD0-318B-37A4-8294D99972E5}|zd5_1_Melekhova_Marina.csproj|d:\\users\\\u043C\u0430\u0440\u0438\u043D\u0430\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\2 \u043A\u0443\u0440\u0441\\\u0443\u043F_\u043C\u0438\u0440\u043E\u0448\u043D\u0438\u0447\u0435\u043D\u043A\u043E\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 5\\zd5_1_melekhova_marina\\creditcalculatorpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{069E6A14-3AD0-318B-37A4-8294D99972E5}|zd5_1_Melekhova_Marina.csproj|solutionrelative:creditcalculatorpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{069E6A14-3AD0-318B-37A4-8294D99972E5}|zd5_1_Melekhova_Marina.csproj|d:\\users\\\u043C\u0430\u0440\u0438\u043D\u0430\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\2 \u043A\u0443\u0440\u0441\\\u0443\u043F_\u043C\u0438\u0440\u043E\u0448\u043D\u0438\u0447\u0435\u043D\u043A\u043E\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 5\\zd5_1_melekhova_marina\\welcomepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{069E6A14-3AD0-318B-37A4-8294D99972E5}|zd5_1_Melekhova_Marina.csproj|solutionrelative:welcomepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Users\\\u041C\u0430\u0440\u0438\u043D\u0430\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\2 \u043A\u0443\u0440\u0441\\\u0423\u041F_\u041C\u0438\u0440\u043E\u0448\u043D\u0438\u0447\u0435\u043D\u043A\u043E\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 5\\zd5_1_Melekhova_Marina\\obj\\Debug\\net10.0-windows10.0.19041.0\\win-x64\\Platforms\\Windows\\App.g.i.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:obj\\Debug\\net10.0-windows10.0.19041.0\\win-x64\\Platforms\\Windows\\App.g.i.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\\u041C\u0430\u0440\u0438\u043D\u0430\\AppData\\Local\\Temp\\.vsdbgsrc\\7d35107a4a202a2ce1ba29db3a7dc496cd07128526ccb8ed53e564c829e6c8e5\\WelcomePage.xaml.xsg.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{069E6A14-3AD0-318B-37A4-8294D99972E5}|zd5_1_Melekhova_Marina.csproj|d:\\users\\\u043C\u0430\u0440\u0438\u043D\u0430\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\2 \u043A\u0443\u0440\u0441\\\u0443\u043F_\u043C\u0438\u0440\u043E\u0448\u043D\u0438\u0447\u0435\u043D\u043A\u043E\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 5\\zd5_1_melekhova_marina\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{069E6A14-3AD0-318B-37A4-8294D99972E5}|zd5_1_Melekhova_Marina.csproj|solutionrelative:app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "WelcomePage.xaml",
+              "DocumentMoniker": "D:\\Users\\\u041C\u0430\u0440\u0438\u043D\u0430\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\2 \u043A\u0443\u0440\u0441\\\u0423\u041F_\u041C\u0438\u0440\u043E\u0448\u043D\u0438\u0447\u0435\u043D\u043A\u043E\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 5\\zd5_1_Melekhova_Marina\\WelcomePage.xaml",
+              "RelativeDocumentMoniker": "WelcomePage.xaml",
+              "ToolTip": "D:\\Users\\\u041C\u0430\u0440\u0438\u043D\u0430\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\2 \u043A\u0443\u0440\u0441\\\u0423\u041F_\u041C\u0438\u0440\u043E\u0448\u043D\u0438\u0447\u0435\u043D\u043A\u043E\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 5\\zd5_1_Melekhova_Marina\\WelcomePage.xaml",
+              "RelativeToolTip": "WelcomePage.xaml",
+              "ViewState": "AgIAAEoAAAAAAAAAAADwv2oAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-12T06:17:44.647Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CreditCalculatorPage.xaml",
+              "DocumentMoniker": "D:\\Users\\\u041C\u0430\u0440\u0438\u043D\u0430\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\2 \u043A\u0443\u0440\u0441\\\u0423\u041F_\u041C\u0438\u0440\u043E\u0448\u043D\u0438\u0447\u0435\u043D\u043A\u043E\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 5\\zd5_1_Melekhova_Marina\\CreditCalculatorPage.xaml",
+              "RelativeDocumentMoniker": "CreditCalculatorPage.xaml",
+              "ToolTip": "D:\\Users\\\u041C\u0430\u0440\u0438\u043D\u0430\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\2 \u043A\u0443\u0440\u0441\\\u0423\u041F_\u041C\u0438\u0440\u043E\u0448\u043D\u0438\u0447\u0435\u043D\u043A\u043E\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 5\\zd5_1_Melekhova_Marina\\CreditCalculatorPage.xaml",
+              "RelativeToolTip": "CreditCalculatorPage.xaml",
+              "ViewState": "AgIAAFQAAAAAAAAAAADwv3QAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-12T06:27:55.33Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CreditCalculatorPage.xaml.cs",
+              "DocumentMoniker": "D:\\Users\\\u041C\u0430\u0440\u0438\u043D\u0430\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\2 \u043A\u0443\u0440\u0441\\\u0423\u041F_\u041C\u0438\u0440\u043E\u0448\u043D\u0438\u0447\u0435\u043D\u043A\u043E\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 5\\zd5_1_Melekhova_Marina\\CreditCalculatorPage.xaml.cs",
+              "RelativeDocumentMoniker": "CreditCalculatorPage.xaml.cs",
+              "ToolTip": "D:\\Users\\\u041C\u0430\u0440\u0438\u043D\u0430\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\2 \u043A\u0443\u0440\u0441\\\u0423\u041F_\u041C\u0438\u0440\u043E\u0448\u043D\u0438\u0447\u0435\u043D\u043A\u043E\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 5\\zd5_1_Melekhova_Marina\\CreditCalculatorPage.xaml.cs",
+              "RelativeToolTip": "CreditCalculatorPage.xaml.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAADwv28AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T06:17:59.028Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CurrencyRatesPage.xaml",
+              "DocumentMoniker": "D:\\Users\\\u041C\u0430\u0440\u0438\u043D\u0430\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\2 \u043A\u0443\u0440\u0441\\\u0423\u041F_\u041C\u0438\u0440\u043E\u0448\u043D\u0438\u0447\u0435\u043D\u043A\u043E\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 5\\zd5_1_Melekhova_Marina\\CurrencyRatesPage.xaml",
+              "RelativeDocumentMoniker": "CurrencyRatesPage.xaml",
+              "ToolTip": "D:\\Users\\\u041C\u0430\u0440\u0438\u043D\u0430\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\2 \u043A\u0443\u0440\u0441\\\u0423\u041F_\u041C\u0438\u0440\u043E\u0448\u043D\u0438\u0447\u0435\u043D\u043A\u043E\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 5\\zd5_1_Melekhova_Marina\\CurrencyRatesPage.xaml",
+              "RelativeToolTip": "CurrencyRatesPage.xaml",
+              "ViewState": "AgIAACMAAAAAAAAAAADwvzoAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-12T06:17:58.081Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CurrencyRatesPage.xaml.cs",
+              "DocumentMoniker": "D:\\Users\\\u041C\u0430\u0440\u0438\u043D\u0430\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\2 \u043A\u0443\u0440\u0441\\\u0423\u041F_\u041C\u0438\u0440\u043E\u0448\u043D\u0438\u0447\u0435\u043D\u043A\u043E\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 5\\zd5_1_Melekhova_Marina\\CurrencyRatesPage.xaml.cs",
+              "RelativeDocumentMoniker": "CurrencyRatesPage.xaml.cs",
+              "ToolTip": "D:\\Users\\\u041C\u0430\u0440\u0438\u043D\u0430\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\2 \u043A\u0443\u0440\u0441\\\u0423\u041F_\u041C\u0438\u0440\u043E\u0448\u043D\u0438\u0447\u0435\u043D\u043A\u043E\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 5\\zd5_1_Melekhova_Marina\\CurrencyRatesPage.xaml.cs",
+              "RelativeToolTip": "CurrencyRatesPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T06:17:51.295Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WelcomePage.xaml.cs",
+              "DocumentMoniker": "D:\\Users\\\u041C\u0430\u0440\u0438\u043D\u0430\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\2 \u043A\u0443\u0440\u0441\\\u0423\u041F_\u041C\u0438\u0440\u043E\u0448\u043D\u0438\u0447\u0435\u043D\u043A\u043E\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 5\\zd5_1_Melekhova_Marina\\WelcomePage.xaml.cs",
+              "RelativeDocumentMoniker": "WelcomePage.xaml.cs",
+              "ToolTip": "D:\\Users\\\u041C\u0430\u0440\u0438\u043D\u0430\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\2 \u043A\u0443\u0440\u0441\\\u0423\u041F_\u041C\u0438\u0440\u043E\u0448\u043D\u0438\u0447\u0435\u043D\u043A\u043E\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 5\\zd5_1_Melekhova_Marina\\WelcomePage.xaml.cs",
+              "RelativeToolTip": "WelcomePage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T06:17:35.787Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "D:\\Users\\\u041C\u0430\u0440\u0438\u043D\u0430\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\2 \u043A\u0443\u0440\u0441\\\u0423\u041F_\u041C\u0438\u0440\u043E\u0448\u043D\u0438\u0447\u0435\u043D\u043A\u043E\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 5\\zd5_1_Melekhova_Marina\\App.xaml.cs",
+              "RelativeDocumentMoniker": "App.xaml.cs",
+              "ToolTip": "D:\\Users\\\u041C\u0430\u0440\u0438\u043D\u0430\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\2 \u043A\u0443\u0440\u0441\\\u0423\u041F_\u041C\u0438\u0440\u043E\u0448\u043D\u0438\u0447\u0435\u043D\u043A\u043E\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 5\\zd5_1_Melekhova_Marina\\App.xaml.cs",
+              "RelativeToolTip": "App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T06:19:04.961Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "App.g.i.cs",
+              "DocumentMoniker": "D:\\Users\\\u041C\u0430\u0440\u0438\u043D\u0430\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\2 \u043A\u0443\u0440\u0441\\\u0423\u041F_\u041C\u0438\u0440\u043E\u0448\u043D\u0438\u0447\u0435\u043D\u043A\u043E\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 5\\zd5_1_Melekhova_Marina\\obj\\Debug\\net10.0-windows10.0.19041.0\\win-x64\\Platforms\\Windows\\App.g.i.cs",
+              "RelativeDocumentMoniker": "obj\\Debug\\net10.0-windows10.0.19041.0\\win-x64\\Platforms\\Windows\\App.g.i.cs",
+              "ToolTip": "D:\\Users\\\u041C\u0430\u0440\u0438\u043D\u0430\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\2 \u043A\u0443\u0440\u0441\\\u0423\u041F_\u041C\u0438\u0440\u043E\u0448\u043D\u0438\u0447\u0435\u043D\u043A\u043E\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 5\\zd5_1_Melekhova_Marina\\obj\\Debug\\net10.0-windows10.0.19041.0\\win-x64\\Platforms\\Windows\\App.g.i.cs",
+              "RelativeToolTip": "obj\\Debug\\net10.0-windows10.0.19041.0\\win-x64\\Platforms\\Windows\\App.g.i.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAewEQAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T06:29:39.16Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "WelcomePage.xaml.xsg.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0438\u043D\u0430\\AppData\\Local\\Temp\\.vsdbgsrc\\7d35107a4a202a2ce1ba29db3a7dc496cd07128526ccb8ed53e564c829e6c8e5\\WelcomePage.xaml.xsg.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0438\u043D\u0430\\AppData\\Local\\Temp\\.vsdbgsrc\\7d35107a4a202a2ce1ba29db3a7dc496cd07128526ccb8ed53e564c829e6c8e5\\WelcomePage.xaml.xsg.cs",
+              "ViewState": "AgIAANsAAAAAAAAAAAAnwO8AAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T06:29:21.371Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

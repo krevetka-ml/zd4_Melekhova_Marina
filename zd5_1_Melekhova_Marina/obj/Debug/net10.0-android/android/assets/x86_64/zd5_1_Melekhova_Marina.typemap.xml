@@ -1,0 +1,10 @@
+<api type="debug" assembly-name="zd5_1_Melekhova_Marina" mvid="85bafd5ae1c043dc895752c81738a395">
+  <java-to-managed>
+    <entry java-name="crc643f9e46cb42c630b3/MainActivity" managed-name="zd4_Melekhova_Marina.MainActivity, zd5_1_Melekhova_Marina" managed-type-token-id="33554443" />
+    <entry java-name="crc643f9e46cb42c630b3/MainApplication" managed-name="zd4_Melekhova_Marina.MainApplication, zd5_1_Melekhova_Marina" managed-type-token-id="33554444" />
+  </java-to-managed>
+  <managed-to-java>
+    <entry java-name="crc643f9e46cb42c630b3/MainActivity" managed-name="zd4_Melekhova_Marina.MainActivity, zd5_1_Melekhova_Marina" managed-type-token-id="33554443" />
+    <entry java-name="crc643f9e46cb42c630b3/MainApplication" managed-name="zd4_Melekhova_Marina.MainApplication, zd5_1_Melekhova_Marina" managed-type-token-id="33554444" />
+  </managed-to-java>
+</api>

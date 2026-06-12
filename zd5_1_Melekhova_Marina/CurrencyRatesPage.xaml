@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="zd4_Melekhova_Marina.CurrencyRatesPage"
+             Title="Курсы валют">
+
+    <!-- стили css внутри страницы -->
+    <ContentPage.Resources>
+        <StyleSheet>
+            <![CDATA[
+                /* тёмный фон страницы */
+                ^contentpage {
+                    background-color: #1e1e1e;
+                }
+                /* заголовки */
+                .titleLabel {
+                    font-size: 18;
+                    font-weight: bold;
+                    color: #ffffff;
+                }
+                /* названия валют */
+                .currencyName {
+                    font-size: 16;
+                    color: #cccccc;
+                }
+                /* значения курсов */
+                .currencyValue {
+                    font-size: 20;
+                    color: #4CAF50;
+                    font-weight: bold;
+                }
+            ]]>
+        </StyleSheet>
+    </ContentPage.Resources>
+
+    <VerticalStackLayout Padding="20" Spacing="20">
+
+        <!-- сетка из двух колонок -->
+        <Grid ColumnDefinitions="*,*">
+
+            <!-- левая колонка: курсы валют -->
+            <VerticalStackLayout Grid.Column="0" Spacing="15">
+                <Label Text="Центробанк РФ:" StyleClass="titleLabel"/>
+                <Label Text="USD" StyleClass="currencyName"/>
+                <Label Text="80.000" StyleClass="currencyValue"/>
+                <Label Text="EUR" StyleClass="currencyName" Margin="0,10,0,0"/>
+                <Label Text="86.000" StyleClass="currencyValue"/>
+            </VerticalStackLayout>
+
+            <!-- правая колонка: дата -->
+            <VerticalStackLayout Grid.Column="1" Spacing="15">
+                <Label Text="Текущая дата:" StyleClass="titleLabel"/>
+                <DatePicker x:Name="datePicker" HorizontalOptions="FillAndExpand"/>
+            </VerticalStackLayout>
+
+        </Grid>
+
+    </VerticalStackLayout>
+</ContentPage>
