@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="zd4_Melekhova_Marina.WelcomePage"
+             Title="">
+
+    <ContentPage.Resources>
+        <StyleSheet>
+            <![CDATA[
+                ^contentpage {
+                    background-color: #1e1e1e;
+                }
+                .welcomeHeader {
+                    font-size: 32;
+                    font-weight: bold;
+                    color: #ffffff;
+                    text-align: center;
+                    margin: 40 0 30 0;
+                }
+                .fieldLabel {
+                    font-size: 16;
+                    color: #cccccc;
+                    margin: 10 0 5 5;
+                }
+                .inputField {
+                    background-color: #2d2d2d;
+                    color: #ffffff;
+                    padding: 14;
+                    border-radius: 8;
+                    border-color: #555555;
+                    border-width: 1;
+                    margin-bottom: 15;
+                }
+                .signinButton {
+                    background-color: #2196F3;
+                    color: white;
+                    font-size: 18;
+                    font-weight: bold;
+                    padding: 14;
+                    border-radius: 8;
+                    margin-top: 10;
+                    margin-bottom: 20;
+                }
+                .checkboxLabel {
+                    font-size: 14;
+                    color: #cccccc;
+                }
+                .forgotLink {
+                    font-size: 14;
+                    color: #2196F3;
+                    text-align: end;
+                }
+                .optionsRow {
+                    margin-top: 5;
+                    margin-bottom: 10;
+                }
+                .errorLabel {
+                    color: #f44336;
+                    font-size: 13;
+                    margin-top: 10;
+                    text-align: center;
+                }
+            ]]>
+        </StyleSheet>
+    </ContentPage.Resources>
+
+    <VerticalStackLayout Padding="30" Spacing="5">
+
+        <Label Text="WELCOME" StyleClass="welcomeHeader"/>
+
+        <Label Text="Username" StyleClass="fieldLabel"/>
+        <Entry x:Name="usernameEntry" Placeholder="Enter your username" StyleClass="inputField"/>
+
+        <Label Text="Password" StyleClass="fieldLabel"/>
+        <Entry x:Name="passwordEntry" Placeholder="Enter your password" IsPassword="True" StyleClass="inputField"/>
+
+        <Button x:Name="signinButton" Text="Sign in" Clicked="OnSignInClicked" StyleClass="signinButton"/>
+
+        <Grid StyleClass="optionsRow">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <HorizontalStackLayout Grid.Column="0" Spacing="5">
+                <CheckBox x:Name="rememberCheckBox"/>
+                <Label Text="Remember me" VerticalOptions="Center" StyleClass="checkboxLabel"/>
+            </HorizontalStackLayout>
+
+            <Label Grid.Column="1" 
+                   Text="I forgot!" 
+                   HorizontalOptions="End" 
+                   StyleClass="forgotLink">
+                <Label.GestureRecognizers>
+                    <TapGestureRecognizer Tapped="OnForgotTapped"/>
+                </Label.GestureRecognizers>
+            </Label>
+        </Grid>
+
+        <Label x:Name="errorLabel" IsVisible="False" StyleClass="errorLabel"/>
+
+    </VerticalStackLayout>
+</ContentPage>

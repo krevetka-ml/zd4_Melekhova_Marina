@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="zd4_Melekhova_Marina.CurrencyRatesPage"
+             Title="Курсы валют">
+
+    <ContentPage.Resources>
+        <StyleSheet>
+            <![CDATA[
+        ^contentpage {
+            background-color: #1e1e1e;
+        }
+        .titleLabel {
+            font-size: 18;
+            font-weight: bold;
+            color: #ffffff;
+        }
+        .currencyName {
+            font-size: 16;
+            color: #cccccc;
+        }
+        .currencyValue {
+            font-size: 20;
+            color: #4CAF50;
+            font-weight: bold;
+        }
+        .dropdownStyle {
+            background-color: #2d2d2d;
+            color: #ffffff;
+            padding: 10;
+            border-radius: 8;
+            margin-top: 10;
+        }
+        .buttonStyle {
+            background-color: #2196F3;
+            color: white;
+            font-size: 16;
+            font-weight: bold;
+            padding: 12;
+            border-radius: 8;
+            margin-top: 15;
+        }
+        .sliderStyle {
+            margin-top: 10;
+        }
+        .sliderLabel {
+            color: #ffffff;
+            text-align: center;
+            margin-top: 5;
+        }
+        .resultStyle {
+            background-color: #2d2d2d;
+            padding: 10;
+            border-radius: 8;
+            margin-top: 15;
+        }
+        .resultText {
+            color: #2196F3;
+            font-size: 14;
+        }
+        .sizeButton {
+            background-color: #2196F3;
+            color: white;
+            font-size: 14;
+            padding: 10;
+            border-radius: 8;
+        }
+    ]]>
+        </StyleSheet>
+    </ContentPage.Resources>
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="15">
+
+            <!-- сетка из двух колонок -->
+            <Grid ColumnDefinitions="*,*">
+
+                <!-- левая колонка: курсы валют -->
+                <VerticalStackLayout Grid.Column="0" Spacing="15">
+                    <Label Text="Центробанк РФ:" StyleClass="titleLabel"/>
+                    <Label Text="USD" StyleClass="currencyName"/>
+                    <Label x:Name="usdRateLabel" Text="80.00 ₽" StyleClass="currencyValue"/>
+                    <Label Text="EUR" StyleClass="currencyName" Margin="0,10,0,0"/>
+                    <Label x:Name="eurRateLabel" Text="86.00 ₽" StyleClass="currencyValue"/>
+                </VerticalStackLayout>
+
+                <!-- правая колонка: дата -->
+                <VerticalStackLayout Grid.Column="1" Spacing="15">
+                    <Label Text="Текущая дата:" StyleClass="titleLabel"/>
+                    <DatePicker x:Name="datePicker" HorizontalOptions="FillAndExpand"/>
+                </VerticalStackLayout>
+
+            </Grid>
+
+            <!-- разделитель -->
+            <BoxView HeightRequest="1" BackgroundColor="#555555" Margin="0,10"/>
+
+            <!-- DROPDOWN -->
+            <Label Text="Выберите опцию:" StyleClass="currencyName"/>
+            <Picker x:Name="optionPicker" Title="DROPDOWN" StyleClass="dropdownStyle">
+                <Picker.Items>
+                    <x:String>Профессиональный</x:String>
+                    <x:String>Расширенный</x:String>
+                    <x:String>Базовый</x:String>
+                </Picker.Items>
+            </Picker>
+
+            <!-- LARGE NORMAL SMALL -->
+            <Label Text="Размер шрифта:" StyleClass="currencyName" Margin="0,10,0,0"/>
+            <HorizontalStackLayout Spacing="10">
+                <Button Text="LARGE" x:Name="largeBtn" Clicked="OnSizeChanged" StyleClass="sizeButton"/>
+                <Button Text="NORMAL" x:Name="normalBtn" Clicked="OnSizeChanged" StyleClass="sizeButton"/>
+                <Button Text="SMALL" x:Name="smallBtn" Clicked="OnSizeChanged" StyleClass="sizeButton"/>
+            </HorizontalStackLayout>
+
+            <!-- КНОПКА BUTTON -->
+            <Button Text="Показать результат" x:Name="mainButton" Clicked="OnButtonClicked" StyleClass="buttonStyle"/>
+
+            <!-- СЛАЙДЕР  -->
+            <Label Text="Значение слайдера:" StyleClass="currencyName"/>
+            <Slider x:Name="mainSlider" Minimum="0" Maximum="100" Value="50" StyleClass="sliderStyle"/>
+            <Label x:Name="sliderValueLabel" Text="50" StyleClass="sliderLabel"/>
+
+            <!-- место для вывода результата -->
+            <Frame StyleClass="resultStyle">
+                <Label x:Name="resultLabel" Text="Нажмите кнопку" StyleClass="resultText"/>
+            </Frame>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

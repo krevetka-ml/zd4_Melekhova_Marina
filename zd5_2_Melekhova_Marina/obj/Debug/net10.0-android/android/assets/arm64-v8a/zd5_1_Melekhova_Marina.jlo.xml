@@ -1,0 +1,15 @@
+<api>
+  <jcw-types>
+    <type name="MainActivity" package="crc643f9e46cb42c630b3" application_java_class="android.app.Application" mono_runtime_initialization="mono.MonoPackageManager.LoadApplication (context);" extends_type="crc6488302ad6e9e4df1a.MauiAppCompatActivity" partial_assembly_qualified_name="zd4_Melekhova_Marina.MainActivity, zd5_1_Melekhova_Marina">
+      <constructors>
+        <constructor name="MainActivity" method="n_.ctor:()V:" jni_signature="()V" managed_parameters="" retval="void" is_dynamically_registered="True" />
+        <constructor name="MainActivity" method="n_.ctor:(I)V:" jni_signature="(I)V" managed_parameters="System.Int32, System.Private.CoreLib" params="int p0" retval="void" is_dynamically_registered="True" super_call="p0" activate_call="p0" />
+      </constructors>
+    </type>
+    <type name="MainApplication" package="crc643f9e46cb42c630b3" application_java_class="android.app.Application" mono_runtime_initialization="mono.MonoPackageManager.LoadApplication (context);" extends_type="crc6488302ad6e9e4df1a.MauiApplication" is_application="True" partial_assembly_qualified_name="zd4_Melekhova_Marina.MainApplication, zd5_1_Melekhova_Marina" application_constructor="MainApplication" />
+  </jcw-types>
+  <acw-types partial-assembly-name="zd5_1_Melekhova_Marina" module-name="zd5_1_Melekhova_Marina.dll">
+    <type assembly-qualified-name="zd4_Melekhova_Marina.MainActivity, zd5_1_Melekhova_Marina, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" compat-jni-name="zd4_melekhova_marina.MainActivity" java-key="crc643f9e46cb42c630b3.MainActivity" managed-key="zd4_Melekhova_Marina.MainActivity" partial-assembly-qualified-name="zd4_Melekhova_Marina.MainActivity, zd5_1_Melekhova_Marina" />
+    <type assembly-qualified-name="zd4_Melekhova_Marina.MainApplication, zd5_1_Melekhova_Marina, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" compat-jni-name="zd4_melekhova_marina.MainApplication" java-key="crc643f9e46cb42c630b3.MainApplication" managed-key="zd4_Melekhova_Marina.MainApplication" partial-assembly-qualified-name="zd4_Melekhova_Marina.MainApplication, zd5_1_Melekhova_Marina" />
+  </acw-types>
+</api>
